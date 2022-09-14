@@ -10,5 +10,5 @@ Welcome to the your-tribe-for-life-squad-page wiki!
 🧍🏻Vind je weg door deze repo:
 
 * [🚧 Projectboard](https://github.com/users/Finnvb/projects/1)
-* [✏️ Issues](https://github.com/SCNMC/performance-matters-serverside-optimization/wiki/Results-optimization)
+* [✏️ Issues](https://github.com/Finnvb/your-tribe-for-life-squad-page/issues)
 * [🌐 Live site](https://github.com/SCNMC/keep-users-in-control-chippr.dev/wiki/Debriefing
