@@ -11,4 +11,4 @@ Welcome to the your-tribe-for-life-squad-page wiki!
 
 * [🚧 Projectboard](https://github.com/users/Finnvb/projects/1)
 * [✏️ Issues](https://github.com/Finnvb/your-tribe-for-life-squad-page/issues)
-* [🌐 Live site](https://github.com/SCNMC/keep-users-in-control-chippr.dev/wiki/Debriefing
+* [🌐 Live site]()
