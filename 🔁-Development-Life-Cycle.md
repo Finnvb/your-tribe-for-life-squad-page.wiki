@@ -7,13 +7,13 @@ Tijdens deze sprint hebben wij voor het eerst kennis gemaakt met svelte en prism
 
 Het maken van een datamodel kan helpen bij het bedenken van een structuur die werk met jouw datagegevens. In ons geval bestaat een tribe(leerjaar) uit een aantal squads(klassen) en binnen die squads zijn er members(studenten). Dus wij waren op dit uitgekomen qua structuur: 
 
-Img 
+![data model](https://github.com/Finnvb/your-tribe-for-life-squad-page/blob/main/docs/data%20model.jpg)
 
 Na feedback van Daan hebben wij ook de startjaar toegevoegd bij de tribe. 
 
 Wij hebben ook met de hele squad een datamodel gemaakt voor de FDND prismic repo.  
 
-Img 
+![datamodel](https://github.com/Finnvb/your-tribe-for-life-squad-page/blob/main/docs/squad%20datamodel.png)
 
  
 
@@ -23,13 +23,14 @@ Img
 
 Ons huidig design is gemaakt door [Daan](https://github.com/DaanKorver) die ons heeft geholpen als team lead. In verband met tijd zijn wij met dit design gegaan inplaats van onze eerste idee.  
 
-img 
+![sketch of a website ](https://github.com/Finnvb/your-tribe-for-life-squad-page/blob/main/docs/huidig%20design.PNG)
 
 ## Eerste idee 
 
 Na lang brainstormen waren wij op het idee gekomen om een soort van metro systeem te maken voor de members binnen de founders tribe/squad. Dit omdat iedereen naar school komt met het openbaar vervoer en dit meestal een structuur heeft die later uitgebreid kan worden. Omdat wij nu een kleine opleiding zijn past dit ontwerp bij het idee van een algemene social website waar (oud) studenten hun voortgang bij gehouden kan worden.  
 
-Imgs 
+![](https://github.com/Finnvb/your-tribe-for-life-squad-page/blob/main/docs/sketches.jpg)
+
 
 De inspiratie kwam van de display bordjes in de Japanse treinen en metro’s 
 
@@ -52,5 +53,6 @@ De volgende stap was om dit te tonen op een website. Wij hebben de data gerender
 Wij hebben gebruik gemaakt van github’s projectboards om overzicht en prioriteit te houden. Als eerst hebben wij per losse pagina’s de feature opschreven. Op basis van alle pages en hun feature hebben wij prioriteiten gesteld met behulp van de Moscow methode. De hoogste prioriteit is een must have, should have is voor dingen met een middelhoge prioriteit en een could have is iets wat we wel willen maar die niet per se er hoeft te zijn. 
 
 # Integreren 
-
+to be updated
 # Testen 
+to be updated
